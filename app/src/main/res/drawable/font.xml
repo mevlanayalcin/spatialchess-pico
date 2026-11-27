@@ -1,0 +1,33 @@
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true"
+    android:height="28dp"
+    android:viewportHeight="28"
+    android:viewportWidth="28"
+    android:width="28dp">
+
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M17.612,17.333H15.738L15.23,15.622H12.716L12.207,17.333H10.387L13.041,9.75H15.024L17.612,17.333ZM13.106,14.235H14.85L13.994,11.267L13.106,14.235Z" />
+
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M14,5.25C18.833,5.25 22.75,9.168 22.75,14C22.75,18.833 18.833,22.75 14,22.75C9.168,22.75 5.25,18.833 5.25,14C5.25,9.168 9.168,5.25 14,5.25ZM14,6.917C10.088,6.917 6.917,10.088 6.917,14C6.917,17.912 10.088,21.083 14,21.083C17.912,21.083 21.083,17.912 21.083,14C21.083,10.088 17.912,6.917 14,6.917Z" />
+
+</vector>

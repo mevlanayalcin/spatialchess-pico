@@ -1,0 +1,34 @@
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true"
+    android:height="18dp"
+    android:viewportHeight="18"
+    android:viewportWidth="18"
+    android:width="18dp">
+
+    <group>
+
+        <clip-path android:pathData="M1.5,1.5h15v15h-15z" />
+
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M9,16.5C4.858,16.5 1.5,13.142 1.5,9C1.5,4.858 4.858,1.5 9,1.5C13.142,1.5 16.5,4.858 16.5,9C16.5,13.142 13.142,16.5 9,16.5ZM9.554,10.646C9.554,10.646 11.507,11.799 11.507,9.553L9.554,10.646ZM9.839,12.842V13.73C9.839,13.73 10.233,13.311 10.354,12.849C10.71,12.857 11.019,12.871 11.231,12.897C11.231,12.897 9.081,11.635 6.769,12.897C6.769,12.897 8.468,12.834 9.839,12.842ZM8.447,10.646L6.493,9.553C6.493,11.799 8.447,10.646 8.447,10.646ZM8.999,2.877C5.618,2.877 2.877,5.618 2.877,8.999C2.877,11.053 3.892,12.866 5.444,13.976C5.226,13.29 5.1,12.533 5.1,11.732C5.1,10.56 5.36,9.476 5.801,8.584L5.643,8.725C4.706,7.252 5.16,5.841 5.643,5.509C6.183,5.138 5.925,5.649 5.925,5.649C5.728,6.58 6.287,7.074 6.686,7.301C7.334,6.625 8.133,6.22 9,6.22C9.867,6.22 10.665,6.625 11.313,7.301C11.713,7.073 12.27,6.58 12.073,5.649C12.073,5.649 11.816,5.138 12.355,5.509C12.838,5.841 13.291,7.252 12.355,8.725L12.2,8.585C12.64,9.478 12.9,10.561 12.9,11.732C12.9,12.533 12.773,13.289 12.556,13.975C14.107,12.865 15.121,11.052 15.121,8.999C15.121,5.618 12.38,2.877 8.999,2.877Z" />
+
+    </group>
+
+</vector>

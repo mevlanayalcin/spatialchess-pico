@@ -1,0 +1,27 @@
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true"
+    android:height="20dp"
+    android:viewportHeight="20"
+    android:viewportWidth="20"
+    android:width="20dp">
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M15.589,5.589L11.178,10L15.589,14.411L14.411,15.589L10,11.178L5.589,15.589L4.411,14.411L8.821,10L4.411,5.589L5.589,4.411L10,8.822L14.411,4.411L15.589,5.589Z" />
+
+</vector>

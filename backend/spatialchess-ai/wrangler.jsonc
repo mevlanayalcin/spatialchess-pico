@@ -1,0 +1,11 @@
+{
+  "name": "spatialchess-ai",
+  "main": "index.js",
+  "compatibility_date": "2026-11-01",
+  "ai": { "binding": "AI" },
+  // Workers AI budget: the CoachBudget Durable Object in index.js counts model calls
+  // (6 per minute and 20 per day per caller, 12 per minute and 60 per day for the whole service)
+  // and keeps the model answers of the current UTC day for repeated requests.
+  "durable_objects": { "bindings": [{ "name": "COACH_BUDGET", "class_name": "CoachBudget" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CoachBudget"] }]
+}

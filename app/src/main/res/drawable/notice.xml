@@ -1,0 +1,28 @@
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true"
+    android:height="32dp"
+    android:viewportHeight="32"
+    android:viewportWidth="32"
+    android:width="32dp">
+
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M19.974,9.369C21.174,9.251 22.601,9.435 23.804,9.828C24.127,9.933 24.333,10.242 24.333,10.582V21.293C24.333,21.884 23.73,22.298 23.164,22.131C22.424,21.913 21.448,21.686 20.583,21.686C18.917,21.686 17.793,22.015 16.948,22.465C16.669,22.614 16.478,22.738 16.345,22.836L16.341,22.831C16.243,22.895 16.126,22.933 16,22.933C15.873,22.933 15.756,22.895 15.657,22.83L15.654,22.836C15.521,22.738 15.33,22.614 15.052,22.465C14.207,22.015 12.924,21.686 11.417,21.686C10.617,21.686 9.78,21.767 8.991,21.987C8.375,22.159 7.667,21.736 7.667,21.097C7.667,17.965 7.668,12.358 7.668,10.577C7.668,10.237 7.876,9.937 8.201,9.837C8.963,9.603 10.448,9.242 12.026,9.369C14.303,9.552 14.988,9.839 16,10.42C17.012,9.839 18.114,9.552 19.974,9.369ZM11.417,11.02C10.656,11.02 9.952,11.104 9.333,11.245V20.209C9.985,20.086 10.686,20.019 11.417,20.019C12.823,20.019 14.122,20.266 15.167,20.685V11.863C14.049,11.225 12.686,11.02 11.417,11.02ZM20.583,11.02C19.314,11.02 17.951,11.225 16.833,11.863V20.685C17.878,20.266 19.176,20.019 20.583,20.019C21.314,20.019 22.015,20.086 22.667,20.209V11.245C22.048,11.104 21.344,11.02 20.583,11.02Z" />
+
+</vector>

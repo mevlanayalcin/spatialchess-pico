@@ -1,0 +1,27 @@
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:autoMirrored="true"
+    android:height="14dp"
+    android:viewportHeight="14"
+    android:viewportWidth="14"
+    android:width="14dp">
+
+    <path
+        android:fillColor="#FF4D4D"
+        android:pathData="M6.594,1.429C6.663,1.309 6.783,1.053 7.006,1.224C7.264,1.431 8.807,2.786 8.979,4.741C9.065,5.787 8.757,6.61 8.722,6.697C8.654,6.92 8.345,7.4 9.219,6.869C9.94,6.423 10.369,5.72 10.575,5.325C10.643,5.171 10.764,4.792 10.85,4.775C10.953,4.758 11.158,4.846 11.45,5.445C11.741,6.063 12.016,6.8 12.05,7.864C12.102,8.911 11.725,10.935 9.631,12.685C9.391,12.874 9.374,12.891 8.928,12.685C8.551,12.514 6.182,11.244 5.994,8.465C5.977,8.259 5.977,8.139 5.583,8.465C5.222,8.756 4.656,9.357 4.776,10.472C4.896,11.604 5.17,11.947 5.325,12.119C5.479,12.29 6.045,12.634 4.982,12.377C2.34,11.742 1.928,9.288 1.945,8.465C1.962,7.607 1.927,6.062 3.643,4.741C5.582,3.248 6.251,1.996 6.594,1.429Z" />
+
+</vector>
